@@ -1,8 +1,8 @@
 
-### **Sprint Overview**
+### **📦 Sprint Overview**
 
 
-### **Development Lifecycle**
+### **🌿 Development Lifecycle**
 
 * > [🦋 Analyseren](https://github.com/zainablfz/connect-your-tribe-profile-card/wiki/1-%F0%9F%A6%8B-Analyseren)
 * > [🦋 Ontwerpen](https://github.com/zainablfz/connect-your-tribe-profile-card/wiki/2-%F0%9F%A6%8B-Ontwerpen)

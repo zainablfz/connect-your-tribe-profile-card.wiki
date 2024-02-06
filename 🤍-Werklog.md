@@ -3,9 +3,9 @@
 In de eerste week van het tweede semester ligt de focus op het maken (en redesignen) van je visitekaartje met Node. 
 
 - [x] Je hebt je visitekaartje gemaakt met Node
-- [x] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
-- [x] Je kaartje is gepubliceerd via cyclic.sh
-- [x] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
+- [ ] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- [ ] Je kaartje is gepubliceerd via cyclic.sh
+- [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
 
 ## 📆 5-02-2024 | Intro Node.js
 

@@ -27,3 +27,13 @@ Na het overzetten van mijn visitekaartje in Node, ben ik mijn gegevens gaan invu
 <p align="center">
 <img width="1300" alt="Scherm­afbeelding 2024-02-06 om 15 10 52" src="https://github.com/zainablfz/connect-your-tribe-profile-card/assets/144009548/a1d10b6b-c485-432d-89c0-61fa1111f4ea">
 </p>
+
+## 📆 6-02-2024 | Practicum visitekaartje met NodeJS
+
+Vandaag heb ik het practicum van Justus gevolgd over NodeJS. Hier is hij in detail gegaan en uitgelegd over hoe dit werkt en wat er in het bestand `server.js` nou precies staat. Ik heb hiervan aantekeningen gemaakt: 
+
+
+
+
+
+Na het practicum ben ik de data van de WHOIS API gaan verwerken in mijn code. 

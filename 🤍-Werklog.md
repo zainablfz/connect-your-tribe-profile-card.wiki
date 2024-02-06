@@ -19,3 +19,11 @@ Vervolgens ben ik bezig geweest met het overzetten van mijn oude visitekaartje n
 - [x] _Je gaat jouw HTML broncode uit elkaar halen en in drie delen opsplitsen: De hele sectie, inclusief de openen tag komen in /views/partials/head.ejs te staan. De en tags komen in `/views/partials/foot.ejs` te staan. Deze delen zetten we apart neer omdat ze op elke pagina in een site hetzelfde zijn. Met `Embedded JavaScript (EJS)` kunnen we deze delen includen en hoeven we onszelf minder te herhalen.. DRY FTW!_
 - [x] _Zet de rest van de HTML van jouw visitekaartje in /views/index.ejs. Let op: overschrijf bij het kopiëren de eerste en laatste regel niet! De opdracht die je hier ziet is de EJS manier om bestanden te includen: `<%- include('./partials/head') %>` zegt zoveel als, neem de inhoud van het head.ejs bestand en plaats dat hier._
 - [x] _Ga na of er eventueel extra code is die je als include wilt opnemen omdat het op meerdere pagina’s herhaald wordt, bijvoorbeeld een menu. Maak een extra bestand aan aan voor je menu `/views/partials/menu.ejs` en include het op dezelfde manier als bij (3)._
+
+### WHOIS API
+
+Na het overzetten van mijn visitekaartje in Node, ben ik mijn gegevens gaan invullen in de WHOIS API. Hierbij kan ik en anderen die hier gebruik van maken deze gebruiken voor zijn/haar project. 
+
+<p align="center">
+<img width="1300" alt="Scherm­afbeelding 2024-02-06 om 15 10 52" src="https://github.com/zainablfz/connect-your-tribe-profile-card/assets/144009548/a1d10b6b-c485-432d-89c0-61fa1111f4ea">
+</p>

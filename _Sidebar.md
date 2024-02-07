@@ -1,5 +1,5 @@
 
-## **📦 Home**
+## **📦 Inhoud**
 
 > [Home](https://github.com/zainablfz/connect-your-tribe-profile-card/wiki)
 

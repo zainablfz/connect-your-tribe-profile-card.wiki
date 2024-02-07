@@ -1,9 +1,9 @@
 
-## **📦 Inhoud**
+## **📦  Inhoud**
 
 > [Home](https://github.com/zainablfz/connect-your-tribe-profile-card/wiki)
 
-## **🌿 Development Lifecycle**
+## **🌿  Development Lifecycle**
 
 
  >  *  [🦋 Analyseren](https://github.com/zainablfz/connect-your-tribe-profile-card/wiki/1-%F0%9F%A6%8B-Analyseren) 

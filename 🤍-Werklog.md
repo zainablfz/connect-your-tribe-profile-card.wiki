@@ -58,6 +58,7 @@ Ik heb besloten om een redesign te geven aan mijn profile card. Hiervoor heb ik 
 
 ### Figma 
 
+Hierna heb ik dit in Figma gemaakt, om een beter beeld te krijgen van wat ik precies wil bouwen
 
 
  

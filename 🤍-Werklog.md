@@ -42,4 +42,22 @@ Vandaag heb ik het practicum van Justus gevolgd over NodeJS. Hier is hij in deta
 
 
 
-Na het practicum ben ik de data van de WHOIS API gaan verwerken in mijn code. 
+Na het practicum ben ik de data van de WHOIS API gaan verwerken in mijn code. Dit ziet er zo uit:
+
+
+
+## 📆 7-02-2024 | Redesign visitekaartje
+
+- [ ] Maak een schets voor jouw visitekaartje nieuwe stijl, denk aan alle lessen uit Semester 1: The Static Web.
+- [ ] Maak een breakdown met goede HTML tags en wat hints over CSS en eventueel JS voor interactie.
+- [ ] Geef met een afwijkende kleur aan welke gegevens uit whois.fdnd.nl komen.
+
+### Breakdown schetsen
+
+Ik heb besloten om een redesign te geven aan mijn profile card. Hiervoor heb ik eerst een breakdownschets gemaakt. 
+
+### Figma 
+
+
+
+ 

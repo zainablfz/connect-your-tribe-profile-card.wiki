@@ -41,6 +41,7 @@ Vandaag heb ik het practicum van Justus gevolgd over NodeJS. Hier is hij in deta
 
 
 
+## 📆 6-02-2024 | Gegevens verwerken uit REST API
 
 Na het practicum ben ik de data van de WHOIS API gaan verwerken in mijn code. Dit ziet er zo uit:
 
@@ -59,6 +60,24 @@ Ik heb besloten om een redesign te geven aan mijn profile card. Hiervoor heb ik 
 ### Figma 
 
 Hierna heb ik dit in Figma gemaakt, om een beter beeld te krijgen van wat ik precies wil bouwen
+
+## 📆 8-02-2024 | Bouwen visitekaartje
+
+
+## 📆 8-02-2024 | Live zetten 
+
+In dit project moeten wij het live zetten via cyclic.sh en heb ik hierbij dit stappenplan doorlopen:
+
+- [ ] Check nog een laatste keer of alles lokaal werkt door je server op te starten.
+- [ ] Commit en Push jouw project naar GitHub
+- [ ] Meld je met behulp van GitHub aan bij [cyclic.sh](https://www.cyclic.sh/)
+- [ ] Klik op [Deploy](https://app.cyclic.sh/#/deploy) en selecteer het tabblad Link Your Own om jouw project te publiceren.
+- [ ] Zoek de juiste repository, connect-your-tribe-profile-card als je niets hernoemd hebt. Cyclic importeert jouw code en voert npm start uit.
+- [ ] Er wordt een unieke naam voor jouw project gegenereerd, de naam van het voorbeeld is https://wandering-hare-overshirt.cyclic.app/.
+ - [ ] Open je visitekaartje in je browser, check of alles werkt en voer daarna deze url in bij jouw repository op GitHub. Op deze manier kan je snel naar jouw visitekaartje navigeren.
+
+
+
 
 
  

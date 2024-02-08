@@ -68,13 +68,13 @@ Hierna heb ik dit in Figma gemaakt, om een beter beeld te krijgen van wat ik pre
 
 In dit project moeten wij het live zetten via cyclic.sh en heb ik hierbij dit stappenplan doorlopen:
 
-- [ ] Check nog een laatste keer of alles lokaal werkt door je server op te starten.
-- [ ] Commit en Push jouw project naar GitHub
-- [ ] Meld je met behulp van GitHub aan bij [cyclic.sh](https://www.cyclic.sh/)
-- [ ] Klik op [Deploy](https://app.cyclic.sh/#/deploy) en selecteer het tabblad Link Your Own om jouw project te publiceren.
-- [ ] Zoek de juiste repository, connect-your-tribe-profile-card als je niets hernoemd hebt. Cyclic importeert jouw code en voert npm start uit.
-- [ ] Er wordt een unieke naam voor jouw project gegenereerd, de naam van het voorbeeld is https://wandering-hare-overshirt.cyclic.app/.
- - [ ] Open je visitekaartje in je browser, check of alles werkt en voer daarna deze url in bij jouw repository op GitHub. Op deze manier kan je snel naar jouw visitekaartje navigeren.
+- [x] Check nog een laatste keer of alles lokaal werkt door je server op te starten.
+- [x] Commit en Push jouw project naar GitHub
+- [x] Meld je met behulp van GitHub aan bij [cyclic.sh](https://www.cyclic.sh/)
+- [x] Klik op [Deploy](https://app.cyclic.sh/#/deploy) en selecteer het tabblad Link Your Own om jouw project te publiceren.
+- [x] Zoek de juiste repository, connect-your-tribe-profile-card als je niets hernoemd hebt. Cyclic importeert jouw code en voert npm start uit.
+- [x] Er wordt een unieke naam voor jouw project gegenereerd, de naam van het voorbeeld is https://wandering-hare-overshirt.cyclic.app/.
+- [x] Open je visitekaartje in je browser, check of alles werkt en voer daarna deze url in bij jouw repository op GitHub. Op deze manier kan je snel naar jouw visitekaartje navigeren.
 
 
 
